@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/ShortGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/ShortGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#download)
 [![License](https://img.shields.io/badge/License-proprietary%20freeware-b7791f)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=shortgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#download) · [What it does](#what-it-does) · [Where the pictures come from](#where-the-pictures-come-from) · [Voices](#voices) · [Requirements](#requirements)
@@ -32,14 +32,14 @@ It drafts a script, narrates it, burns in word by word captions, and renders a 1
 to upload to TikTok, YouTube Shorts or Reels. No stock footage, no AI generated imagery, no
 subscription.
 
-Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/) range.
+Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=shortgeek) range.
 
 ---
 
 ## Download
 
 **[Download the latest release](https://github.com/techygeekshome/ShortGeek/releases/latest)**, or read about it on the
-**[ShortGeek product page](https://techygeekshome.info/shortgeek/)**.
+**[ShortGeek product page](https://techygeekshome.info/shortgeek/?utm_source=github&utm_medium=referral&utm_campaign=shortgeek)**.
 
 Windows 10 or 11, 64-bit. Nothing else to install.
 
@@ -113,7 +113,7 @@ Nothing is AI generated and nothing is somebody else's footage passed off as you
 - **It does not upload your videos or screenshots.** Everything renders on this machine. Your
   narration text is the exception: the default Edge voice sends it to Microsoft's speech service,
   or to ElevenLabs if you add your own key and choose that voice. The offline voice sends nothing.
-  Full details are on the [privacy page](https://techygeekshome.info/shortgeek/privacy/).
+  Full details are on the [privacy page](https://techygeekshome.info/shortgeek/privacy/?utm_source=github&utm_medium=referral&utm_campaign=shortgeek).
 
 ---
 
