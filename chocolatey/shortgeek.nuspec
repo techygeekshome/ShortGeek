@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>shortgeek</id>
-    <version>2.0.1</version>
+    <version>2.1.0</version>
     <title>ShortGeek</title>
     <authors>TechyGeeksHome</authors>
     <owners>techygeekshome</owners>
@@ -25,7 +25,7 @@ voice that sends nothing is also available. Privacy details: https://techygeeksh
 Free to download and use. Python and ffmpeg are inside the installer, so there is nothing to
 install first.</description>
     <summary>Free vertical short video maker for Windows, narrated and captioned, on your own machine</summary>
-    <releaseNotes>https://github.com/techygeekshome/ShortGeek/releases/tag/v2.0.1</releaseNotes>
+    <releaseNotes>https://github.com/techygeekshome/ShortGeek/releases/tag/v2.1.0</releaseNotes>
     <copyright>Copyright (c) 2026 TechyGeeksHome</copyright>
     <tags>shortgeek video shorts reels tiktok captions text-to-speech windows</tags>
     <projectSourceUrl>https://github.com/techygeekshome/ShortGeek</projectSourceUrl>
