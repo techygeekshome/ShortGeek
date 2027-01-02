@@ -19,7 +19,7 @@ body{margin:0;background:var(--bg);font-family:var(--ui-font);color:var(--text);
 .hidden{display:none !important;}
 
 .app-shell{display:flex;min-height:100vh;}
-.sidebar{width:212px;background:var(--sidebar);color:var(--muted);padding:16px 12px;flex-shrink:0;
+.sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;width:212px;background:var(--sidebar);color:var(--muted);padding:16px 12px;flex-shrink:0;
          border-right:1px solid var(--border);display:flex;flex-direction:column;}
 .brand{display:flex;align-items:center;gap:10px;margin-bottom:22px;padding:0 4px;}
 .brand-mark{width:38px;height:38px;border-radius:9px;background:var(--accent-soft);display:flex;align-items:center;
@@ -164,3 +164,11 @@ body{margin:0;background:var(--bg);font-family:var(--ui-font);color:var(--text);
 .badge.ok{background:rgba(59,165,92,.13);color:var(--success);}
 .badge.new{background:rgba(224,166,43,.13);color:var(--highlight);}
 .badge.off{background:rgba(124,134,153,.13);color:var(--muted-2);}
+
+.nav-foot .ghost-btn[hidden]{display:none}
+.guides-menu{position:fixed;z-index:70;display:flex;flex-direction:column;min-width:240px;padding:5px;
+  background:var(--panel);border:1px solid var(--border);border-radius:8px;box-shadow:0 8px 24px #0008}
+.guides-menu[hidden]{display:none}
+.guides-menu button{text-align:left;background:none;border:0;border-radius:5px;padding:8px 10px;
+  font:inherit;font-size:12.5px;color:var(--muted);cursor:pointer}
+.guides-menu button:hover,.guides-menu button:focus-visible{background:var(--accent);color:#fff;outline:0}

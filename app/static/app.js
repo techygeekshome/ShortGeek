@@ -349,6 +349,7 @@ async function loadAbout() {
     const data = await jsonFetch("/api/about");
     $("#aboutVersion").textContent = data.version;
     APP_VERSION = data.version;
+    showWhatsNew(data.updated);
     $("#verline").textContent = "v" + data.version;
     if (data.licence) $("#aboutLicence").textContent = data.licence;
     const list = $("#changelogList");
@@ -644,7 +645,7 @@ function initChrome() {
     if (e.key === "Escape" && !$("#brandVeil").classList.contains("on")) closeVeils();
   });
   document.querySelectorAll("[data-open]").forEach((b) => {
-    b.addEventListener("click", () => window.open(b.dataset.open, "_blank", "noopener"));
+    b.addEventListener("click", () => openLink(b.dataset.open, "about"));
   });
 
   $("#frSave").addEventListener("click", () => saveFirstRun(false));

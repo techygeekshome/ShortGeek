@@ -16,9 +16,10 @@ from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel
 
 from . import jobs
-from .config import BASE_DIR, CACHE_DIR, LIBRARY_DIR, config
+from .config import BASE_DIR, CACHE_DIR, DATA_DIR, LIBRARY_DIR, config
 from .scripting.writer import Beat, Script
 from .tts import router as tts_router
+from .updated import just_updated
 from .version import APP_LICENCE, APP_VERSION, CHANGELOG
 from .video import assemble
 from .visuals import backgrounds, cards
@@ -260,9 +261,13 @@ def api_backgrounds_custom_delete(filename: str):
 
 # ---------------------------------------------------------------------- about -
 
+# The brand question is answered once, on the first run, so an answer means the app was used before.
+UPDATED = just_updated(APP_VERSION, DATA_DIR, used_before=bool(config.get("brand_configured")))
+
+
 @app.get("/api/about")
 def api_about():
-    return {"version": APP_VERSION, "changelog": CHANGELOG, "licence": APP_LICENCE}
+    return {"version": APP_VERSION, "changelog": CHANGELOG, "licence": APP_LICENCE, "updated": UPDATED}
 
 
 # ----------------------------------------------------------------- settings -
