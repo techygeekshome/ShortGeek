@@ -61,6 +61,9 @@ jobs:
           pip install -r requirements.txt
           pip install pyinstaller
 
+      - name: Run the unit tests
+        run: python -m unittest discover -s tests -t . -v
+
       - name: Fetch ffmpeg
         shell: pwsh
         run: |
@@ -179,5 +182,7 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
         uses: softprops/action-gh-release@v2
         with:
+          # A new tag starts as a draft, so it can be checked before anyone is offered it.
+          draft: ${{ inputs.release_tag == '' }}
           tag_name: ${{ inputs.release_tag != '' && inputs.release_tag || github.ref_name }}
           files: packaging/Output/ShortGeekSetup.exe

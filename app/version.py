@@ -8,13 +8,21 @@ The app was called Shorts Studio up to 1.12.0 and was never released publicly.
 Version numbering restarts at 1.0.0 for the first public ShortGeek release; the
 older entries are kept below because the fixes in them are real."""
 
-APP_VERSION = "2.0.1"
+APP_VERSION = "2.1.0"
 
 # Shown on the About page. Kept here so there is one place to change it if the
 # licence ever changes.
 APP_LICENCE = "Freeware"
 
 CHANGELOG = [
+    {
+        "version": "2.1.0",
+        "notes": [
+            "Added Guides, a short list of articles on our website that suit ShortGeek. It is built in, and opens only what you click.",
+            "After an update, See what's new is shown once and opens ShortGeek's page on our website.",
+            "Links to our website now say they came from ShortGeek, so we can count visits. They say nothing about you, and the app itself sends nothing.",
+        ],
+    },
     {
         "version": "2.0.1",
         "notes": [
